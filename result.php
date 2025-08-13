@@ -1,5 +1,6 @@
 <?php
 
+declare(strict_types=1);
 
 // التأكد من أن الطلب تم بواسطة POST (لزيادة الأمان)
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
